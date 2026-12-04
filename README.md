@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0410-split-array-largest-sum) |
 | [0860-lemonade-change](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0042-trapping-rain-water](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0055-jump-game) |
 | [0198-house-robber](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0410-split-array-largest-sum) |
