@@ -4,7 +4,7 @@ public:
 
         int n = nums.size();
 
-        int low=0,high=0,minl=INT_MAX,len=0,sum=0,c=0;
+        int low=0,high=0,minl=INT_MAX,len=0,sum=0;
 
         while(high<n) {
 
@@ -15,14 +15,13 @@ public:
                 minl = min(minl,len);
                 sum -= nums[low];
                 low++;
-                c++;
             }
 
             high++;
 
         }
 
-        if(c==0) return 0;
+        if(minl == INT_MAX) return 0;
 
         return minl;
         
