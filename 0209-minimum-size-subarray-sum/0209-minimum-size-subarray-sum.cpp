@@ -4,23 +4,27 @@ public:
 
         int n = nums.size();
 
-        int sum =0, minl=INT_MAX,left=0;
+        int low=0,high=0,minl=INT_MAX,len=0,sum=0,c=0;
 
-        for(int i =0;i<n;i++) {
+        while(high<n) {
 
-            sum += nums[i];
+            sum += nums[high];
 
             while(sum>=target) {
-                minl = min(i-left+1,minl);
-                sum -= nums[left];
-                left++;
+                len = high-low+1;
+                minl = min(minl,len);
+                sum -= nums[low];
+                low++;
+                c++;
             }
+
+            high++;
 
         }
 
-    if(minl!=INT_MAX) return minl;
+        if(c==0) return 0;
 
-        return 0;
+        return minl;
         
     }
 };
