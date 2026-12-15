@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2643-row-with-maximum-ones](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2643-row-with-maximum-ones) |
 | [2733-neither-minimum-nor-maximum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2733-neither-minimum-nor-maximum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Greedy
 |  |
 | ------- |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2109-adding-spaces-to-a-string](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2109-adding-spaces-to-a-string) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3884-first-matching-character-from-both-ends](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String
 |  |
 | ------- |
