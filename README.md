@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2733-neither-minimum-nor-maximum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2733-neither-minimum-nor-maximum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Greedy
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0410-split-array-largest-sum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0410-split-array-largest-sum) |
 | [0860-lemonade-change](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Stack
 |  |
 | ------- |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3884-first-matching-character-from-both-ends](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## String
 |  |
 | ------- |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2089-find-target-indices-after-sorting-array](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2733-neither-minimum-nor-maximum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/2733-neither-minimum-nor-maximum) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
