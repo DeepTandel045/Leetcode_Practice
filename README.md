@@ -233,4 +233,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
