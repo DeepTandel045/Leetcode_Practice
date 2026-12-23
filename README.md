@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0162-find-peak-element](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0198-house-robber) |
+| [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0347-top-k-frequent-elements) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0066-plus-one](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0258-add-digits) |
 | [1154-day-of-the-year](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/1154-day-of-the-year) |
 | [1492-the-kth-factor-of-n](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/1492-the-kth-factor-of-n) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0258-add-digits) |
 | [1492-the-kth-factor-of-n](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -237,4 +240,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0182-duplicate-emails) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
