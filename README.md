@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0050-powx-n) |
 ## Divide and Conquer
 |  |
 | ------- |
