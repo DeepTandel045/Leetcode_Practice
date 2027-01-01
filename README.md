@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0198-house-robber](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0229-majority-element-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0410-split-array-largest-sum) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0560-subarray-sum-equals-k) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -216,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0347-top-k-frequent-elements) |
 | [0881-boats-to-save-people](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
 | [0922-sort-array-by-parity-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0922-sort-array-by-parity-ii) |
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0347-top-k-frequent-elements) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/1704-determine-if-string-halves-are-alike) |
@@ -270,4 +274,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
