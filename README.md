@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0055-jump-game](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0152-maximum-product-subarray](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0392-is-subsequence](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0392-is-subsequence) |
 | [0881-boats-to-save-people](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0347-top-k-frequent-elements) |
@@ -277,4 +280,12 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0169-majority-element](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/DeepTandel045/Leetcode_Practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
